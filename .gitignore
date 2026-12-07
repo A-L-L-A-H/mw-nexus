@@ -9,3 +9,7 @@
 *.db-shm
 .env
 .env.*
+!.env.example
+.plan/
+test-results/
+*.log
